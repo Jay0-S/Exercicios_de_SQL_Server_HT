@@ -1,0 +1,3 @@
+SELECT * FROM DimStore
+--WHERE STATUS = 'OFF'
+WHERE CloseDate IS NOT NULL
